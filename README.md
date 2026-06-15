@@ -4,7 +4,7 @@ Portfólio pessoal com foco em desenvolvimento fullstack, dados/BI e evolução 
 
 ## Link do site
 
-- GitHub Pages: (adicione aqui depois de publicar)
+- GitHub Pages: https://giovanna-balochini.github.io/portfolio/
 
 ## Como rodar localmente
 
